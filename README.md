@@ -93,7 +93,7 @@ npm test
 
 - Swagger UI: `http://localhost:3000/docs`
 - Raw OpenAPI spec: `http://localhost:3000/swagger.yaml`
-- Postman collection: `postman/clinic-management.postman_collection.json` (not present in this repository)
+- Postman collection: `postman/clinic-management.postman_collection.json`
 
 ## Docker
 
