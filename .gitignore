@@ -1,0 +1,27 @@
+node_modules/
+.env
+uploads/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build files
+dist/
+build/
+
+# Testing
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker overrides
+docker-compose.override.yml
